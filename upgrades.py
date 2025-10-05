@@ -2,7 +2,7 @@ import json
 print("Loading json files...")
 INPUT_FILE = "Json/upgrades.json"
 OUTPUT_FILE = "Maxed/upgrades.json"
-
+# TODO: add the sccore multiplier thingy
 with open(INPUT_FILE, "r", encoding="utf-8") as f:
     save = json.load(f)
 inner = json.loads(save["data"])
